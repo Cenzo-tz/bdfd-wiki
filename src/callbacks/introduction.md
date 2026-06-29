@@ -1,4 +1,7 @@
-# Callbacks
-Callbacks in BDFD are functions for triggers which are executed when a certain action is performed. These actions include banning, unbanning, user joining, user leaving, and more.
+ # Callbacks
 
-Callbacks are not used in the command code, they are used in the command trigger. This section will explain the various callbacks you can use. 
+Callbacks are special trigger functions in BDFD that run automatically when a specific event occurs. These events include actions such as a user joining or leaving a server, being banned or unbanned, and many more.
+
+Unlike regular functions, callbacks are not placed inside the command code. Instead, they are used as the command trigger, allowing the command to execute automatically whenever the associated event happens.
+
+This section covers all available callbacks and explains how each one works.
